@@ -1,0 +1,96 @@
+ptau: build/ppot_0080_15.ptau sha256 4a8eb5a754ed4710d6ad603c2e1a89c72325a448e4474f8694d2c71c7c272f3d
+beacon: 147a9eab11483dd22a12ed558cc3ae08c95982e8a14a70fe84df6ad88d997fda (10 iterations)
+[INFO]  snarkJS: Contribution Hash: 
+		38426e4b 9eefe2e5 02da53f5 7cbc9549
+		47b34bac cd85d9d0 dbc0870c dc092cc6
+		58e3913b 2dec31a1 312e6af6 540d3dc0
+		db8fc994 3624d9ba 0e1aafd3 5c1a3137
+[INFO]  snarkJS: Reading r1cs
+[INFO]  snarkJS: Reading tauG1
+[INFO]  snarkJS: Reading tauG2
+[INFO]  snarkJS: Reading alphatauG1
+[INFO]  snarkJS: Reading betatauG1
+[INFO]  snarkJS: Circuit hash: 
+		0dad1a78 2e735c97 5a9329ed c9b0b088
+		bcb2510a e385af36 47576d2a 3050ade1
+		dd67de92 70a60348 cd23d956 3f51b41b
+		f26a30b8 ccb9a28c f50245b0 b5edfc1b
+[INFO]  snarkJS: Circuit Hash: 
+		0dad1a78 2e735c97 5a9329ed c9b0b088
+		bcb2510a e385af36 47576d2a 3050ade1
+		dd67de92 70a60348 cd23d956 3f51b41b
+		f26a30b8 ccb9a28c f50245b0 b5edfc1b
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #2 beacon:
+		38426e4b 9eefe2e5 02da53f5 7cbc9549
+		47b34bac cd85d9d0 dbc0870c dc092cc6
+		58e3913b 2dec31a1 312e6af6 540d3dc0
+		db8fc994 3624d9ba 0e1aafd3 5c1a3137
+[INFO]  snarkJS: Beacon generator: 147a9eab11483dd22a12ed558cc3ae08c95982e8a14a70fe84df6ad88d997fda
+[INFO]  snarkJS: Beacon iterations Exp: 10
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #1 contributor-1:
+		bee2d7a3 104b3a66 45da4f59 05c366e5
+		dc335948 32364288 0ff1189a cba64437
+		312703e2 e5f5cc33 6172b437 c916ae01
+		c68794b1 59999b47 7384af01 fc08516f
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!
+spend.zkey sha256 7af9726baac52af45e061659065954293d0ce73fdd1022e5e615759888ca83c3
+[INFO]  snarkJS: Contribution Hash: 
+		d291321b bed96fb3 b7e69c2c b2102a60
+		65fd8eb0 414d3cb5 0efba48c 6193e36f
+		05e7e9d4 71d9eba2 0adad475 9e625d78
+		c6d3962a 4845c967 bb3bd60b 5d7b6f7b
+[INFO]  snarkJS: Reading r1cs
+[INFO]  snarkJS: Reading tauG1
+[INFO]  snarkJS: Reading tauG2
+[INFO]  snarkJS: Reading alphatauG1
+[INFO]  snarkJS: Reading betatauG1
+[INFO]  snarkJS: Circuit hash: 
+		39632fb4 8fe585a7 da804297 b124bc6a
+		ad5da9fe af31c353 a4e2499e bd31c2a6
+		76faae6e 9ea2c098 c637a028 7306beac
+		84553d93 cdb94e0d cbdb4d9f 3541be63
+[INFO]  snarkJS: Circuit Hash: 
+		39632fb4 8fe585a7 da804297 b124bc6a
+		ad5da9fe af31c353 a4e2499e bd31c2a6
+		76faae6e 9ea2c098 c637a028 7306beac
+		84553d93 cdb94e0d cbdb4d9f 3541be63
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #2 beacon:
+		d291321b bed96fb3 b7e69c2c b2102a60
+		65fd8eb0 414d3cb5 0efba48c 6193e36f
+		05e7e9d4 71d9eba2 0adad475 9e625d78
+		c6d3962a 4845c967 bb3bd60b 5d7b6f7b
+[INFO]  snarkJS: Beacon generator: 147a9eab11483dd22a12ed558cc3ae08c95982e8a14a70fe84df6ad88d997fda
+[INFO]  snarkJS: Beacon iterations Exp: 10
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #1 contributor-1:
+		b3dda4c2 6b9b1285 91fe54ac 8d02e870
+		6c26f280 ca5c065f 0ae398e6 23771876
+		83594835 09810082 e1189c02 91657e27
+		d43c254a e84e986e e4401bca 01942cac
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!
+position.zkey sha256 f4ca2f9a116e50817d012f719faefe739b27b76a6fa20cf780e217058d857468
+[INFO]  snarkJS: Circuit Hash: 
+		0dad1a78 2e735c97 5a9329ed c9b0b088
+		bcb2510a e385af36 47576d2a 3050ade1
+		dd67de92 70a60348 cd23d956 3f51b41b
+		f26a30b8 ccb9a28c f50245b0 b5edfc1b
+[INFO]  snarkJS: Contribution Hash: 
+		bee2d7a3 104b3a66 45da4f59 05c366e5
+		dc335948 32364288 0ff1189a cba64437
+		312703e2 e5f5cc33 6172b437 c916ae01
+		c68794b1 59999b47 7384af01 fc08516f
+[INFO]  snarkJS: Circuit Hash: 
+		39632fb4 8fe585a7 da804297 b124bc6a
+		ad5da9fe af31c353 a4e2499e bd31c2a6
+		76faae6e 9ea2c098 c637a028 7306beac
+		84553d93 cdb94e0d cbdb4d9f 3541be63
+[INFO]  snarkJS: Contribution Hash: 
+		b3dda4c2 6b9b1285 91fe54ac 8d02e870
+		6c26f280 ca5c065f 0ae398e6 23771876
+		83594835 09810082 e1189c02 91657e27
+		d43c254a e84e986e e4401bca 01942cac
