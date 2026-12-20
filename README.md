@@ -48,7 +48,7 @@ The keys come from a phase 2 ceremony on top of the Perpetual Powers of Tau (`pp
 `ceremony/BEACON.txt` the beacon.
 
 A fake proof is only possible if every contributor of both phases kept their secret. One honest contributor who discarded
-theirs is enough, and the ceremony has only a few contributors in phase 2. Treat this as a launch-stage trust assumption.
+theirs is enough. Phase 2 had one contributor plus the beacon, so treat it as a launch-stage trust assumption.
 
 | File | SHA-256 |
 | :--- | :--- |
