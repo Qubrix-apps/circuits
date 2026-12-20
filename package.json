@@ -1,0 +1,29 @@
+{
+  "name": "qubrix-circuits",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Qubrix ZK circuits (Circom, Groth16), the ceremony keys and the JS helpers that match them",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./js/index.js",
+    "./prover": "./js/prover.js",
+    "./node": "./js/node.js"
+  },
+  "scripts": {
+    "compile": "bash scripts/build.sh",
+    "setup": "bash scripts/setup.sh",
+    "prepare:test": "bash scripts/build.sh && bash scripts/setup.sh",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "circomlibjs": "0.1.7",
+    "snarkjs": "0.7.5"
+  },
+  "devDependencies": {
+    "circomlib": "2.0.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
