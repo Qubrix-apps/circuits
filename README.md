@@ -29,7 +29,7 @@ recipient, fee or range.
 The Merkle tree has 20 levels, an empty leaf is `0` and an input of amount `0` skips the tree check (it stands in for a
 missing note). Amounts are limited to 248 bits.
 
-## Files
+## Layout
 
 | Path | Contents |
 | :--- | :--- |
@@ -93,12 +93,9 @@ ones to fail. The Groth16 tests prove with the throwaway keys, change one public
 
 ## Related
 
-| Repository | What it holds |
-| :--- | :--- |
-| [contracts](https://github.com/Qubrix-apps/contracts) | The pool and the two verifiers made from these keys |
-| [interfaces](https://github.com/Qubrix-apps/interfaces) | The ABI and the contract addresses |
-| [docs](https://github.com/Qubrix-apps/docs) | How privacy works in Qubrix, and its limits |
+[contracts](https://github.com/Qubrix-apps/contracts) (the pool and the two verifiers made from these keys) · [interfaces](https://github.com/Qubrix-apps/interfaces)
+(ABI and addresses) · [docs](https://github.com/Qubrix-apps/docs) (how privacy works in Qubrix, and its limits)
 
 ## License
 
-[MIT](LICENSE)
+MIT
